@@ -1,1 +1,1 @@
-A Coffee at day with a stranger makes a new friend daily. 
+A Coffee a day with a stranger makes a new friend daily. 
